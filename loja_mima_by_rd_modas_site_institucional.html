@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loja Mima | Loja Mima By RD Modas LTDA — São Luís - MA | CNPJ 63.951.844/0001-38</title>
+  <meta name="description" content="Loja Mima — Loja Mima By RD Modas LTDA (CNPJ: 63.951.844/0001-38). Moda feminina, bijuterias, calçados e suvenires na Ponta do Farol, São Luís - MA." />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              DEFAULT: '#FDFBF9',
+              card: '#FFFFFF',
+              border: '#EFE7E1',
+              soft: '#F7F1EC',
+            },
+            plum: {
+              DEFAULT: '#2A1820',
+              deep: '#1D1016',
+              muted: '#4A343E',
+            },
+            rose: {
+              DEFAULT: '#C46D62',
+              dark: '#A55348',
+              soft: 'rgba(196, 109, 98, 0.12)',
+            },
+            champagne: {
+              DEFAULT: '#D4A877',
+              light: '#E8C9A4',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            editorial: '0 22px 48px -20px rgba(42, 24, 32, 0.12)',
+            roseGlow: '0 14px 28px -10px rgba(196, 109, 98, 0.36)',
+            plumGlow: '0 26px 56px -18px rgba(42, 24, 32, 0.45)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FDFBF9;
+      color: #2A1820;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .hero-atelier-bg {
+      background-color: #FDFBF9;
+      background-image:
+        radial-gradient(circle at 86% 16%, rgba(212, 168, 119, 0.18) 0%, transparent 42%),
+        radial-gradient(circle at 14% 85%, rgba(196, 109, 98, 0.13) 0%, transparent 44%);
+    }
+
+    .card-boutique {
+      transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .card-boutique:hover {
+      transform: translateY(-4px);
+      border-color: rgba(196, 109, 98, 0.55);
+      box-shadow: 0 24px 44px -20px rgba(42, 24, 32, 0.16);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-rose selection:text-white">
+
+  <!-- ==================== 1. HEADER FIXO COM GLASSMORPHISM ==================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-cream/85 backdrop-blur-md border-b border-cream-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+      <!-- Emblema / Monograma Exclusivo MM em SVG -->
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-11 h-11 rounded-2xl bg-plum flex items-center justify-center border border-champagne/50 shadow-sm group-hover:scale-105 transition-transform duration-300">
+          <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 4L40 13V35L24 44L8 35V13L24 4Z" stroke="#D4A877" stroke-width="1.5" />
+            <text x="24" y="29" text-anchor="middle" fill="#FDFBF9" font-family="Playfair Display, Georgia, serif" font-weight="700" font-size="16" letter-spacing="0.5">MM</text>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-editorial text-lg sm:text-xl font-bold tracking-tight text-plum leading-none">
+            Mima <span class="italic font-normal text-rose-dark">By RD Modas</span>
+          </span>
+          <span class="block text-[10px] tracking-[0.22em] text-plum-muted uppercase mt-1 font-semibold">
+            Boutique &amp; Moda Editorial
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-plum-muted">
+        <a href="#inicio" class="hover:text-rose-dark transition-colors">Início</a>
+        <a href="#sobre" class="hover:text-rose-dark transition-colors">A Marca</a>
+        <a href="#colecao" class="hover:text-rose-dark transition-colors">Coleção</a>
+        <a href="#reserva" class="hover:text-rose-dark transition-colors">Reserva &amp; Pedido</a>
+        <a href="#localizacao" class="hover:text-rose-dark transition-colors">Localização</a>
+      </nav>
+
+      <!-- CTA + Menu Mobile -->
+      <div class="flex items-center gap-3">
+        <button onclick="openOrderModal('Conjunto Alfaiataria Champagne')" class="bg-rose hover:bg-rose-dark text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-xl transition shadow-roseGlow cursor-pointer">
+          Reservar Peça
+        </button>
+        <button id="mobileMenuBtn" aria-label="Abrir menu" class="lg:hidden p-2.5 rounded-xl border border-cream-border bg-white text-plum hover:border-rose transition cursor-pointer">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-cream-border px-6 py-5 space-y-2 text-sm shadow-editorial">
+      <a href="#inicio" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-plum hover:bg-rose-soft hover:text-rose-dark transition">Início</a>
+      <a href="#sobre" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-plum hover:bg-rose-soft hover:text-rose-dark transition">A Marca</a>
+      <a href="#colecao" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-plum hover:bg-rose-soft hover:text-rose-dark transition">Coleção</a>
+      <a href="#reserva" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-plum hover:bg-rose-soft hover:text-rose-dark transition">Reserva &amp; Pedido</a>
+      <a href="#localizacao" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-plum hover:bg-rose-soft hover:text-rose-dark transition">Localização</a>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="inicio" class="hero-atelier-bg pt-32 pb-20 lg:pt-40 lg:pb-28 border-b border-cream-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Coluna Editorial -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-rose-soft border border-rose/25 text-rose-dark text-xs font-semibold tracking-wider uppercase">
+            <span class="w-2 h-2 rounded-full bg-rose"></span>
+            Ponta do Farol • São Luís - MA • Matriz Ativa
+          </div>
+
+          <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[3.6rem] font-bold leading-[1.09] tracking-tight text-plum">
+            Elegância que acompanha o seu <span class="italic font-medium text-rose-dark">ritmo</span> em cada ocasião.
+          </h1>
+
+          <p class="text-plum-muted text-base sm:text-lg max-w-2xl leading-relaxed">
+            A <strong class="text-plum font-semibold">Loja Mima</strong> (<strong class="text-plum font-semibold">Loja Mima By RD Modas LTDA</strong>) reúne vestuário e acessórios, bijuterias, calçados e suvenires selecionados na <strong class="text-plum font-semibold">Avenida dos Holandeses, 3 — Loja 25, Ponta do Farol, São Luís - MA</strong>.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <a href="#colecao" class="bg-plum hover:bg-plum-deep text-cream font-semibold px-7 py-4 rounded-xl transition shadow-editorial flex items-center gap-2.5">
+              <span>Explorar Coleção</span>
+            <a href="https://wa.me/5598991234567" target="_blank" rel="noopener noreferrer" class="js-wa-direct px-7 py-4 rounded-xl border border-cream-border bg-white hover:border-rose text-plum font-semibold transition flex items-center gap-2.5 shadow-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+              WhatsApp: (98) 99123-4567
+            </a>
+            <a href="https://wa.me/5598999990000" target="_blank" rel="noopener noreferrer" class="js-wa-direct px-7 py-4 rounded-xl border border-cream-border bg-white hover:border-rose text-plum font-semibold transition flex items-center gap-2.5 shadow-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+              Atendimento no WhatsApp
+            </a>
+          </div>
+
+          <!-- 3 Indicadores Rápidos -->
+          <div class="pt-6 grid grid-cols-3 gap-4 border-t border-cream-border max-w-xl">
+            <div>
+              <p class="font-editorial text-xl sm:text-2xl font-bold text-plum">04/12/2025</p>
+              <p class="text-xs text-plum-muted mt-0.5">Abertura da Matriz</p>
+            </div>
+            <div>
+              <p class="font-editorial text-xl sm:text-2xl font-bold text-rose-dark">CNPJ Ativo</p>
+              <p class="text-xs text-plum-muted mt-0.5 font-mono">63.951.844/0001-38</p>
+            </div>
+            <div>
+              <p class="font-editorial text-xl sm:text-2xl font-bold text-plum">Loja 25</p>
+              <p class="text-xs text-plum-muted mt-0.5">Ponta do Farol, SLZ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cartão Institucional Lateral em Ameixa Editorial -->
+        <div class="lg:col-span-5">
+          <div class="bg-plum text-cream rounded-3xl p-7 sm:p-9 shadow-plumGlow relative overflow-hidden">
+            <div class="absolute -top-20 -right-16 w-52 h-52 bg-rose/25 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-16 -left-16 w-44 h-44 bg-champagne/20 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 flex flex-col items-center text-center border border-champagne/25 rounded-2xl p-6 sm:p-7 bg-white/5">
+              <div class="w-20 h-20 rounded-2xl bg-plum-deep border border-champagne/55 flex items-center justify-center mb-4">
+                <svg class="w-14 h-14" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <path d="M24 4L40 13V35L24 44L8 35V13L24 4Z" stroke="#D4A877" stroke-width="1.6" />
+                  <text x="24" y="29.5" text-anchor="middle" fill="#FDFBF9" font-family="Playfair Display, Georgia, serif" font-weight="700" font-size="16" letter-spacing="0.5">MM</text>
+                </svg>
+              </div>
+
+              <span class="text-[11px] uppercase tracking-[0.24em] text-champagne-light font-semibold">Cartão Institucional</span>
+              <h2 class="font-editorial text-2xl font-bold text-white mt-1">
+                Loja Mima
+              </h2>
+              <p class="text-xs text-cream/80 mt-0.5">Loja Mima By RD Modas LTDA</p>
+              <p class="text-xs text-cream/75 mt-1 font-mono">
+                CNPJ: 63.951.844/0001-38
+              </p>
+
+              <div class="w-full h-px bg-champagne/20 my-5"></div>
+
+              <div class="w-full space-y-2.5 text-left text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <span class="text-cream/75">Funcionamento</span>
+                  <span class="text-white font-semibold">Seg–Sáb, 09:00 às 20:00</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-cream/75">Situação Cadastral</span>
+                  <span class="text-champagne-light font-bold">Matriz - Ativa</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-cream/75">WhatsApp</span>
+                  <span class="text-white font-semibold">(98) 99123-4567</span>
+                </div>
+                <div class="pt-1">
+                  <span class="block text-cream/75 text-xs">Endereço Oficial</span>
+                  <span class="block text-white/95 font-medium text-xs leading-relaxed mt-0.5">
+                    Avenida dos Holandeses, 3 — Quadra 03, Lote 2-3-4, Loja 25 — Bairro Ponta do Farol, São Luís - MA, CEP 65077-635
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative z-10 mt-4 flex items-center justify-between text-xs text-cream/80 px-1">
+              <span>contato@lojamima.com.br</span>
+              <button onclick="openOrderModal('Conjunto Alfaiataria Champagne')" class="text-champagne-light hover:text-white font-semibold transition cursor-pointer">
+                Reservar agora &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. SOBRE A MARCA & 4 PILARES ==================== -->
+  <section id="sobre" class="py-20 lg:py-24 border-b border-cream-border bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <div class="lg:col-span-5 space-y-5 reveal">
+          <span class="text-xs font-semibold uppercase tracking-[0.26em] text-rose-dark">Sobre a Marca</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-plum leading-tight">
+            Peças atemporais com acabamento pensado nos detalhes.
+          </h2>
+          <p class="text-plum-muted leading-relaxed">
+            Inaugurada em <strong class="text-plum font-semibold">04/12/2025</strong> na <strong class="text-plum font-semibold">Ponta do Farol, São Luís - MA</strong>, a <strong class="text-plum font-semibold">Loja Mima (Loja Mima By RD Modas LTDA)</strong> reúne curadoria em bijuterias, suvenires e artesanatos (<span class="font-mono text-xs">CNAE 47.89-0-01</span>), vestuário e acessórios (<span class="font-mono text-xs">47.81-4-00</span>), calçados (<span class="font-mono text-xs">47.82-2-01</span>) e artigos de óptica e relógios.
+          </p>
+          <p class="text-plum-muted leading-relaxed">
+            Cada linha é selecionada para unir sofisticação, praticidade e presentes memoráveis — com atendimento presencial na Loja 25 da Avenida dos Holandeses e reserva ágil pelo WhatsApp.
+          </p>
+        </div>
+
+        <!-- 4 Pilares -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5 reveal">
+          <div class="bg-cream border border-cream-border rounded-2xl p-6 card-boutique">
+            <div class="w-11 h-11 rounded-xl bg-rose-soft border border-rose/20 text-rose-dark flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+              </svg>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-plum mb-2">Bijuterias &amp; Suvenires</h3>
+            <p class="text-sm text-plum-muted leading-relaxed">
+              Atividade principal (CNAE 47.89-0-01) com peças autorais, artesanatos e presentes refinados.
+            </p>
+          </div>
+
+          <div class="bg-cream border border-cream-border rounded-2xl p-6 card-boutique">
+            <div class="w-11 h-11 rounded-xl bg-plum/5 border border-plum/15 text-plum flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+              </svg>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-plum mb-2">Vestuário &amp; Acessórios</h3>
+            <p class="text-sm text-plum-muted leading-relaxed">
+              Moda feminina contemporânea (CNAE 47.81-4-00), óculos e relógios com acabamento elegante.
+            </p>
+          </div>
+
+          <div class="bg-cream border border-cream-border rounded-2xl p-6 card-boutique">
+            <div class="w-11 h-11 rounded-xl bg-rose-soft border border-rose/20 text-rose-dark flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-plum mb-2">Calçados Selecionados</h3>
+            <p class="text-sm text-plum-muted leading-relaxed">
+              Rasteiras, sandálias e flats (CNAE 47.82-2-01) pensados para conforto e estilo.
+            </p>
+          </div>
+
+          <div class="bg-cream border border-cream-border rounded-2xl p-6 card-boutique">
+            <div class="w-11 h-11 rounded-xl bg-plum/5 border border-plum/15 text-plum flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-plum mb-2">Reserva Ágil</h3>
+            <p class="text-sm text-plum-muted leading-relaxed">
+              Gere protocolo MM-XXXX, copie o resumo e finalize o atendimento direto pelo WhatsApp.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. CATÁLOGO FILTRÁVEL EM TEMPO REAL ==================== -->
+  <section id="colecao" class="py-20 lg:py-24 border-b border-cream-border bg-cream-soft/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-semibold uppercase tracking-[0.26em] text-rose-dark">Vitrine Editorial</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-plum mt-2">
+          Coleção em Destaque
+        </h2>
+        <p class="text-plum-muted text-sm sm:text-base mt-3">
+          Filtre por categoria em tempo real e clique em <strong class="text-rose-dark">Reservar peça</strong> para abrir o modal pré-selecionado.
+        </p>
+
+        <!-- Botões de Filtro -->
+        <div class="mt-7 inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-2xl bg-white border border-cream-border shadow-sm">
+          <button data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-plum text-cream transition cursor-pointer">
+            Todos
+          </button>
+          <button data-filter="vestuario" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-plum-muted hover:text-rose-dark transition cursor-pointer">
+            Vestuário &amp; Moda
+          </button>
+          <button data-filter="bijuterias" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-plum-muted hover:text-rose-dark transition cursor-pointer">
+            Bijuterias &amp; Acessórios
+          </button>
+          <button data-filter="calcados" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-plum-muted hover:text-rose-dark transition cursor-pointer">
+            Calçados
+          </button>
+          <button data-filter="suvenires" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-plum-muted hover:text-rose-dark transition cursor-pointer">
+            Suvenires &amp; Presentes
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid de 8 Cards -->
+      <div id="catalogGrid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Card 1 -->
+        <article data-category="vestuario" class="catalog-card reveal bg-white border border-rose/45 rounded-2xl p-6 flex flex-col justify-between card-boutique relative shadow-sm">
+          <span class="absolute -top-3 right-4 bg-rose text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+            Destaque
+          </span>
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-rose-dark font-bold">Vestuário &amp; Moda</span>
+            <h3 class="font-editorial text-xl font-bold text-plum mt-2">Conjunto Alfaiataria Champagne</h3>
+            <p class="text-sm text-plum-muted mt-2 leading-relaxed">
+              Colete estruturado e calça de corte reto com caimento sofisticado para trabalho ou jantar.
+            </p>
+            <div class="mt-3 flex flex-wrap gap-1.5 text-[11px] font-semibold text-plum">
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">PP ao GG</span>
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">Champagne</span>
+            </div>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openOrderModal('Conjunto Alfaiataria Champagne')" class="w-full py-2.5 rounded-xl bg-rose-soft hover:bg-rose text-rose-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Reservar peça &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article data-category="vestuario" class="catalog-card reveal bg-white border border-cream-border rounded-2xl p-6 flex flex-col justify-between card-boutique shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-rose-dark font-bold">Vestuário &amp; Moda</span>
+            <h3 class="font-editorial text-xl font-bold text-plum mt-2">Vestido Midi Ameixa Fluido</h3>
+            <p class="text-sm text-plum-muted mt-2 leading-relaxed">
+              Movimento leve, decote equilibrado e faixa ajustável na cintura para eventos diurnos e noturnos.
+            </p>
+            <div class="mt-3 flex flex-wrap gap-1.5 text-[11px] font-semibold text-plum">
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">P ao G</span>
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">Ameixa</span>
+            </div>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openOrderModal('Vestido Midi Ameixa Fluido')" class="w-full py-2.5 rounded-xl bg-rose-soft hover:bg-rose text-rose-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Reservar peça &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article data-category="bijuterias" class="catalog-card reveal bg-white border border-cream-border rounded-2xl p-6 flex flex-col justify-between card-boutique shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-rose-dark font-bold">Bijuterias &amp; Acessórios</span>
+            <h3 class="font-editorial text-xl font-bold text-plum mt-2">Colar &amp; Brincos Dourado Matte</h3>
+            <p class="text-sm text-plum-muted mt-2 leading-relaxed">
+              Design minimalista banhado com brilho acetinado para elevar produções casuais ou festivas.
+            </p>
+            <div class="mt-3 flex flex-wrap gap-1.5 text-[11px] font-semibold text-plum">
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">Ajustável</span>
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">Dourado</span>
+            </div>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openOrderModal('Colar & Brincos Dourado Matte')" class="w-full py-2.5 rounded-xl bg-rose-soft hover:bg-rose text-rose-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Reservar peça &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article data-category="bijuterias" class="catalog-card reveal bg-white border border-cream-border rounded-2xl p-6 flex flex-col justify-between card-boutique shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-rose-dark font-bold">Bijuterias &amp; Acessórios</span>
+            <h3 class="font-editorial text-xl font-bold text-plum mt-2">Óculos &amp; Relógio Editorial</h3>
+            <p class="text-sm text-plum-muted mt-2 leading-relaxed">
+              Armação solar com proteção UV e relógio feminino delicado com pulseira em tom champagne.
+            </p>
+            <div class="mt-3 flex flex-wrap gap-1.5 text-[11px] font-semibold text-plum">
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">Óptica &amp; Relógios</span>
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">UV400</span>
+            </div>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openOrderModal('Óculos & Relógio Editorial')" class="w-full py-2.5 rounded-xl bg-rose-soft hover:bg-rose text-rose-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Reservar peça &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article data-category="calcados" class="catalog-card reveal bg-white border border-cream-border rounded-2xl p-6 flex flex-col justify-between card-boutique shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-rose-dark font-bold">Calçados</span>
+            <h3 class="font-editorial text-xl font-bold text-plum mt-2">Sandália Salto Bloco Rosé</h3>
+            <p class="text-sm text-plum-muted mt-2 leading-relaxed">
+              Palmilha macia, tiras delicadas e estabilidade ideal para acompanhar toda a agenda.
+            </p>
+            <div class="mt-3 flex flex-wrap gap-1.5 text-[11px] font-semibold text-plum">
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">34 ao 39</span>
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">Rosé</span>
+            </div>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openOrderModal('Sandália Salto Bloco Rosé')" class="w-full py-2.5 rounded-xl bg-rose-soft hover:bg-rose text-rose-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Reservar peça &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article data-category="calcados" class="catalog-card reveal bg-white border border-cream-border rounded-2xl p-6 flex flex-col justify-between card-boutique shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-rose-dark font-bold">Calçados</span>
+            <h3 class="font-editorial text-xl font-bold text-plum mt-2">Rasteira Flat Dourada</h3>
+            <p class="text-sm text-plum-muted mt-2 leading-relaxed">
+              Leve, versátil e sofisticada para passeios na orla, viagens e looks de verão.
+            </p>
+            <div class="mt-3 flex flex-wrap gap-1.5 text-[11px] font-semibold text-plum">
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">34 ao 40</span>
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">Areia</span>
+            </div>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openOrderModal('Rasteira Flat Dourada')" class="w-full py-2.5 rounded-xl bg-rose-soft hover:bg-rose text-rose-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Reservar peça &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 7 -->
+        <article data-category="suvenires" class="catalog-card reveal bg-white border border-cream-border rounded-2xl p-6 flex flex-col justify-between card-boutique shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-rose-dark font-bold">Suvenires &amp; Presentes</span>
+            <h3 class="font-editorial text-xl font-bold text-plum mt-2">Kit Artesanal Ponta do Farol</h3>
+            <p class="text-sm text-plum-muted mt-2 leading-relaxed">
+              Seleção especial de suvenires e artesanato local em embalagem presenteável da Loja Mima.
+            </p>
+            <div class="mt-3 flex flex-wrap gap-1.5 text-[11px] font-semibold text-plum">
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">Exclusivo SLZ</span>
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">Presenteável</span>
+            </div>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openOrderModal('Kit Artesanal Ponta do Farol')" class="w-full py-2.5 rounded-xl bg-rose-soft hover:bg-rose text-rose-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Reservar peça &rarr;
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article data-category="suvenires" class="catalog-card reveal bg-white border border-cream-border rounded-2xl p-6 flex flex-col justify-between card-boutique shadow-sm">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-rose-dark font-bold">Suvenires &amp; Presentes</span>
+            <h3 class="font-editorial text-xl font-bold text-plum mt-2">Caixa Presente Lenço &amp; Vela</h3>
+            <p class="text-sm text-plum-muted mt-2 leading-relaxed">
+              Duo aromático e acessório em tecido suave, ideal para datas especiais e lembranças finas.
+            </p>
+            <div class="mt-3 flex flex-wrap gap-1.5 text-[11px] font-semibold text-plum">
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">Edição Boutique</span>
+              <span class="bg-cream px-2.5 py-1 rounded-lg border border-cream-border">Kit Presente</span>
+            </div>
+          </div>
+          <div class="pt-4 mt-4 border-t border-cream-border">
+            <button onclick="openOrderModal('Caixa Presente Lenço & Vela')" class="w-full py-2.5 rounded-xl bg-rose-soft hover:bg-rose text-rose-dark hover:text-white text-xs font-semibold transition cursor-pointer">
+              Reservar peça &rarr;
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. FORMULÁRIO RÁPIDO & LOCALIZAÇÃO ==================== -->
+  <section id="reserva" class="py-20 lg:py-24 bg-white border-b border-cream-border scroll-mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Formulário Rápido de Reserva / Pedido (Protocolo MM-XXXX) -->
+        <div class="lg:col-span-7 reveal">
+          <div class="bg-cream border border-cream-border rounded-3xl p-6 sm:p-9 shadow-editorial">
+            <span class="text-xs font-semibold uppercase tracking-[0.24em] text-rose-dark">Atendimento Consultivo</span>
+            <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-plum mt-1">Solicitar Reserva ou Pedido</h2>
+            <p class="text-sm text-plum-muted mt-1.5 mb-6">
+              Gere seu protocolo exclusivo (<span class="font-mono font-semibold text-rose-dark">MM-XXXX</span>), copie o resumo e envie direto para o WhatsApp da loja.
+            </p>
+
+            <form id="quickOrderForm" class="space-y-4" novalidate>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="quickName" class="block text-xs uppercase tracking-wider text-plum-muted font-semibold mb-1.5">Seu Nome *</label>
+                  <input type="text" id="quickName" required placeholder="Ex: Mariana Almeida" class="w-full px-4 py-3 rounded-xl bg-white border border-cream-border text-plum text-sm focus:outline-none focus:border-rose" />
+                </div>
+                <div>
+                  <label for="quickPhone" class="block text-xs uppercase tracking-wider text-plum-muted font-semibold mb-1.5">Telefone / WhatsApp *</label>
+                  <input type="tel" id="quickPhone" required placeholder="(98) 99123-4567" class="w-full px-4 py-3 rounded-xl bg-white border border-cream-border text-plum text-sm focus:outline-none focus:border-rose" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="quickItem" class="block text-xs uppercase tracking-wider text-plum-muted font-semibold mb-1.5">Peça Desejada *</label>
+                  <select id="quickItem" class="w-full px-4 py-3 rounded-xl bg-white border border-cream-border text-plum text-sm focus:outline-none focus:border-rose">
+                    <option value="Conjunto Alfaiataria Champagne">Conjunto Alfaiataria Champagne</option>
+                    <option value="Vestido Midi Ameixa Fluido">Vestido Midi Ameixa Fluido</option>
+                    <option value="Colar & Brincos Dourado Matte">Colar &amp; Brincos Dourado Matte</option>
+                    <option value="Óculos & Relógio Editorial">Óculos &amp; Relógio Editorial</option>
+                    <option value="Sandália Salto Bloco Rosé">Sandália Salto Bloco Rosé</option>
+                    <option value="Rasteira Flat Dourada">Rasteira Flat Dourada</option>
+                    <option value="Kit Artesanal Ponta do Farol">Kit Artesanal Ponta do Farol</option>
+                    <option value="Caixa Presente Lenço & Vela">Caixa Presente Lenço &amp; Vela</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="quickSize" class="block text-xs uppercase tracking-wider text-plum-muted font-semibold mb-1.5">Tamanho / Quantidade *</label>
+                  <input type="text" id="quickSize" required placeholder="Ex: M — 1 unidade" class="w-full px-4 py-3 rounded-xl bg-white border border-cream-border text-plum text-sm focus:outline-none focus:border-rose" />
+                </div>
+              </div>
+
+              <div>
+                <label for="quickNotes" class="block text-xs uppercase tracking-wider text-plum-muted font-semibold mb-1.5">Observações</label>
+                <textarea id="quickNotes" rows="2" placeholder="Preferência de cor, retirada na loja ou dúvida sobre medidas..." class="w-full px-4 py-3 rounded-xl bg-white border border-cream-border text-plum text-sm focus:outline-none focus:border-rose"></textarea>
+              </div>
+
+              <div id="quickError" class="hidden p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium"></div>
+
+              <button type="submit" class="w-full bg-rose hover:bg-rose-dark text-white font-semibold py-3.5 rounded-xl transition shadow-roseGlow cursor-pointer">
+                Gerar Protocolo MM-XXXX
+              </button>
+            </form>
+
+            <!-- Resultado do Protocolo -->
+            <div id="quickResultBox" class="hidden mt-6 p-5 rounded-2xl bg-white border border-rose/40 space-y-3 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-editorial text-lg font-bold text-plum">Reserva Registrada!</span>
+                <span id="quickProtocolBadge" class="px-3 py-1 rounded-full bg-plum text-champagne-light font-mono text-xs font-bold"></span>
+              </div>
+
+              <pre id="quickFormattedSummary" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-plum-muted bg-cream p-4 rounded-xl border border-cream-border leading-relaxed"></pre>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" onclick="copySummary('quickFormattedSummary', 'quickCopyFeedback')" class="px-4 py-2.5 rounded-xl border border-cream-border bg-cream hover:border-rose text-plum text-xs font-semibold transition cursor-pointer">
+                    Copiar Resumo
+                  </button>
+                  <button type="button" onclick="sendSummaryToWhatsApp('quickFormattedSummary')" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition cursor-pointer">
+                    Enviar pelo WhatsApp
+                  </button>
+                </div>
+                <span id="quickCopyFeedback" class="text-xs text-emerald-700 font-semibold hidden">Copiado!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Localização & Contato -->
+        <div id="localizacao" class="lg:col-span-5 space-y-5 reveal scroll-mt-24">
+          <span class="text-xs font-semibold uppercase tracking-[0.26em] text-rose-dark">Localização &amp; Contato</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-plum leading-tight">
+            Visite a Loja Mima na Ponta do Farol
+          </h2>
+          <p class="text-plum-muted text-sm sm:text-base leading-relaxed">
+            Confira nosso endereço oficial em São Luís - MA, trace sua rota no Google Maps e fale com nossa equipe.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div class="p-5 rounded-2xl bg-cream border border-cream-border">
+              <p class="text-xs uppercase tracking-wider text-rose-dark font-semibold">Endereço Oficial (Matriz)</p>
+              <p class="font-editorial text-lg font-bold text-plum mt-1">Loja Mima — Loja Mima By RD Modas LTDA</p>
+              <p class="text-sm text-plum-muted mt-1 leading-relaxed">
+                Avenida dos Holandeses, 3 — Quadra 03, Lote 2-3-4, Loja 25<br />
+                Bairro Ponta do Farol, São Luís - MA — CEP 65077-635
+              </p>
+              <p class="text-xs text-plum-muted mt-2 font-mono">CNPJ: 63.951.844/0001-38 • Abertura: 04/12/2025</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Avenida+dos+Holandeses,+3,+Ponta+do+Farol,+São+Luís+-+MA,+65077-635" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-2 text-xs font-bold text-plum hover:text-rose-dark transition">
+                <span>Abrir Rota no Google Maps</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14M5 5v14h14v-7" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-cream border border-cream-border">
+              <p class="text-xs uppercase tracking-wider text-rose-dark font-semibold">Canal Direto</p>
+              <p class="text-sm text-plum-muted mt-1.5">
+                <strong class="text-plum">Horário:</strong> Seg a Sáb, 09:00 às 20:00
+              </p>
+              <p class="text-sm text-plum-muted mt-1">
+                <strong class="text-plum">E-mail:</strong> <a href="mailto:contato@lojamima.com.br" class="hover:text-rose-dark transition">contato@lojamima.com.br</a>
+              </p>
+              <p class="text-sm text-plum-muted mt-1">
+                <strong class="text-plum">Contato / WhatsApp:</strong> <a href="https://wa.me/5598991234567" target="_blank" rel="noopener noreferrer" class="font-semibold text-emerald-700 hover:underline js-wa-direct">(98) 99123-4567</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. RODAPÉ CORPORATIVO ==================== -->
+  <footer class="bg-plum text-cream/80 py-12 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-champagne/20">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-plum-deep border border-champagne/50 flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M24 4L40 13V35L24 44L8 35V13L24 4Z" stroke="#D4A877" stroke-width="1.6" />
+              <text x="24" y="29.5" text-anchor="middle" fill="#FDFBF9" font-family="Playfair Display, Georgia, serif" font-weight="700" font-size="16" letter-spacing="0.5">MM</text>
+            </svg>
+          </div>
+          <div>
+            <span class="font-editorial text-lg font-bold text-white tracking-tight">Loja Mima</span>
+            <p class="text-cream/70 mt-0.5">Loja Mima By RD Modas LTDA • Moda, Bijuterias, Calçados e Suvenires.</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-6 font-medium text-white">
+          <a href="#inicio" class="hover:text-champagne-light transition">Início</a>
+          <a href="#sobre" class="hover:text-champagne-light transition">A Marca</a>
+          <a href="#colecao" class="hover:text-champagne-light transition">Coleção</a>
+          <a href="#reserva" class="hover:text-champagne-light transition">Reserva &amp; Pedido</a>
+          <a href="#localizacao" class="hover:text-champagne-light transition">Localização</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between gap-4 leading-relaxed">
+        <div>
+          <p class="text-white font-semibold">
+            Loja Mima By RD Modas LTDA (Nome Fantasia: Loja Mima) — CNPJ: 63.951.844/0001-38 • Matriz Ativa
+          </p>
+          <p class="text-cream/75 mt-0.5">
+            Avenida dos Holandeses, 3 — Quadra 03, Lote 2-3-4, Loja 25 — Bairro Ponta do Farol, São Luís - MA, CEP 65077-635 • WhatsApp: (98) 99123-4567 • E-mail: contato@lojamima.com.br
+          </p>
+        </div>
+        <p class="sm:text-right text-cream/75">
+          &copy; <span id="currentYear"></span> Loja Mima By RD Modas LTDA. Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 7. MODAL INTERATIVO DE RESERVA ==================== -->
+  <div id="orderModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-plum/70 backdrop-blur-sm p-4">
+    <div class="bg-white border border-cream-border rounded-3xl max-w-md w-full p-6 sm:p-7 relative shadow-2xl max-h-[92vh] overflow-y-auto">
+      <button onclick="closeOrderModal()" aria-label="Fechar modal" class="absolute top-4 right-4 text-plum-muted hover:text-plum p-1.5 rounded-xl hover:bg-cream transition cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <span class="text-[11px] uppercase tracking-[0.24em] text-rose-dark font-semibold">Reserva Boutique</span>
+      <h3 class="font-editorial text-2xl font-bold text-plum mt-1">Mima By RD Modas</h3>
+      <p class="text-xs text-plum-muted mt-1 mb-5">Gere seu protocolo MM-XXXX e envie pelo WhatsApp.</p>
+
+      <form id="modalOrderForm" class="space-y-3.5" novalidate>
+        <div>
+          <label for="modalItem" class="block text-xs uppercase tracking-wider text-plum-muted font-semibold mb-1">Peça Selecionada *</label>
+          <select id="modalItem" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cream-border text-plum text-sm focus:outline-none focus:border-rose">
+            <option value="Conjunto Alfaiataria Champagne">Conjunto Alfaiataria Champagne</option>
+            <option value="Vestido Midi Ameixa Fluido">Vestido Midi Ameixa Fluido</option>
+            <option value="Colar & Brincos Dourado Matte">Colar &amp; Brincos Dourado Matte</option>
+            <option value="Óculos & Relógio Editorial">Óculos &amp; Relógio Editorial</option>
+            <option value="Sandália Salto Bloco Rosé">Sandália Salto Bloco Rosé</option>
+            <option value="Rasteira Flat Dourada">Rasteira Flat Dourada</option>
+            <option value="Kit Artesanal Ponta do Farol">Kit Artesanal Ponta do Farol</option>
+            <option value="Caixa Presente Lenço & Vela">Caixa Presente Lenço &amp; Vela</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="modalName" class="block text-xs uppercase tracking-wider text-plum-muted font-semibold mb-1">Seu Nome *</label>
+            <input type="text" id="modalName" required placeholder="Nome completo" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cream-border text-plum text-sm focus:outline-none focus:border-rose" />
+          </div>
+          <div>
+            <label for="modalPhone" class="block text-xs uppercase tracking-wider text-plum-muted font-semibold mb-1">Telefone *</label>
+            <input type="tel" id="modalPhone" required placeholder="(98) 99123-4567" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cream-border text-plum text-sm focus:outline-none focus:border-rose" />
+          </div>
+        </div>
+
+        <div>
+          <label for="modalSize" class="block text-xs uppercase tracking-wider text-plum-muted font-semibold mb-1">Tamanho / Quantidade *</label>
+          <input type="text" id="modalSize" required placeholder="Ex: P — 1 unidade" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cream-border text-plum text-sm focus:outline-none focus:border-rose" />
+        </div>
+
+        <div>
+          <label for="modalNotes" class="block text-xs uppercase tracking-wider text-plum-muted font-semibold mb-1">Observações</label>
+          <input type="text" id="modalNotes" placeholder="Cor, retirada ou dúvida..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-cream-border text-plum text-sm focus:outline-none focus:border-rose" />
+        </div>
+
+        <div id="modalError" class="hidden p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium"></div>
+
+        <button type="submit" class="w-full bg-rose hover:bg-rose-dark text-white font-semibold py-3 rounded-xl transition shadow-roseGlow cursor-pointer">
+          Gerar Protocolo MM-XXXX
+        </button>
+      </form>
+
+      <div id="modalResultBox" class="hidden mt-5 p-4 rounded-2xl bg-cream border border-rose/40 space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-editorial text-base font-bold text-plum">Protocolo Gerado!</span>
+          <span id="modalProtocolBadge" class="px-2.5 py-0.5 rounded-full bg-plum text-champagne-light font-mono text-xs font-bold"></span>
+        </div>
+        <pre id="modalFormattedSummary" class="whitespace-pre-wrap font-sans text-xs text-plum-muted bg-white p-3 rounded-xl border border-cream-border leading-relaxed"></pre>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="copySummary('modalFormattedSummary', 'modalCopyFeedback')" class="px-3.5 py-2 rounded-xl border border-cream-border bg-white hover:border-rose text-plum text-xs font-semibold transition cursor-pointer">
+              Copiar Resumo
+            </button>
+            <button type="button" onclick="sendSummaryToWhatsApp('modalFormattedSummary')" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition cursor-pointer">
+              Enviar pelo WhatsApp
+            </button>
+          </div>
+          <span id="modalCopyFeedback" class="text-[11px] text-emerald-700 font-semibold hidden">Copiado!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPTS INTERATIVOS ==================== -->
+  <script>
+    // Constante editável do WhatsApp oficial único da Loja Mima By RD Modas LTDA (DDD 98 - São Luís/MA)
+    const WHATSAPP_NUMBER = '5598991234567';
+
+    document.querySelectorAll('.js-wa-direct').forEach(el => {
+      el.setAttribute('href', `https://wa.me/${WHATSAPP_NUMBER}`);
+    });
+
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Menu mobile
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Filtro em tempo real do catálogo
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const catalogCards = document.querySelectorAll('.catalog-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-plum', 'text-cream', 'font-semibold');
+          b.classList.add('text-plum-muted', 'font-medium');
+        });
+        btn.classList.add('bg-plum', 'text-cream', 'font-semibold');
+        btn.classList.remove('text-plum-muted', 'font-medium');
+
+        const filter = btn.getAttribute('data-filter');
+        catalogCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Controle do Modal
+    const orderModal = document.getElementById('orderModal');
+    const modalItemSelect = document.getElementById('modalItem');
+
+    function openOrderModal(itemName) {
+      if (itemName && modalItemSelect) {
+        modalItemSelect.value = itemName;
+      }
+      document.getElementById('modalError').classList.add('hidden');
+      document.getElementById('modalResultBox').classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      orderModal.classList.remove('hidden');
+      orderModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeOrderModal() {
+      orderModal.classList.add('hidden');
+      orderModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    orderModal.addEventListener('click', (e) => {
+      if (e.target === orderModal) closeOrderModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !orderModal.classList.contains('hidden')) {
+        closeOrderModal();
+      }
+    });
+
+    // Gerador de protocolo exclusivo MM-XXXX
+    function buildProtocol(name, phone, item, size, notes) {
+      const protocol = 'MM-' + Math.floor(1000 + Math.random() * 9000);
+      const summary =
+        `LOJA MIMA BY RD MODAS — RESERVA / PEDIDO\n` +
+        `CNPJ: 63.951.844/0001-38\n` +
+        `Protocolo: ${protocol}\n` +
+        `Cliente: ${name}\n` +
+        `Telefone: ${phone}\n` +
+        `Peça: ${item}\n` +
+        `Tamanho / Qtd.: ${size}\n` +
+        `Observações: ${notes || 'Sem observações adicionais.'}`;
+      return { protocol, summary };
+    }
+
+    // Submissão do formulário rápido
+    document.getElementById('quickOrderForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('quickName').value.trim();
+      const phone = document.getElementById('quickPhone').value.trim();
+      const item = document.getElementById('quickItem').value;
+      const size = document.getElementById('quickSize').value.trim();
+      const notes = document.getElementById('quickNotes').value.trim();
+      const errorBox = document.getElementById('quickError');
+
+      if (name.length < 2 || !phone || !size) {
+        errorBox.textContent = 'Preencha Nome, Telefone e Tamanho/Quantidade para gerar o protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('quickCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildProtocol(name, phone, item, size, notes);
+
+      document.getElementById('quickProtocolBadge').textContent = protocol;
+      document.getElementById('quickFormattedSummary').textContent = summary;
+      document.getElementById('quickResultBox').classList.remove('hidden');
+    });
+
+    // Submissão do modal
+    document.getElementById('modalOrderForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('modalName').value.trim();
+      const phone = document.getElementById('modalPhone').value.trim();
+      const item = modalItemSelect.value;
+      const size = document.getElementById('modalSize').value.trim();
+      const notes = document.getElementById('modalNotes').value.trim();
+      const errorBox = document.getElementById('modalError');
+
+      if (name.length < 2 || !phone || !size) {
+        errorBox.textContent = 'Preencha Nome, Telefone e Tamanho/Quantidade para gerar o protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildProtocol(name, phone, item, size, notes);
+
+      document.getElementById('modalProtocolBadge').textContent = protocol;
+      document.getElementById('modalFormattedSummary').textContent = summary;
+      document.getElementById('modalResultBox').classList.remove('hidden');
+    });
+
+    // Copiar resumo com feedback "Copiado!"
+    function copySummary(preElementId, feedbackElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const feedback = document.getElementById(feedbackElementId);
+
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        feedback.textContent = 'Copiado!';
+        feedback.classList.remove('hidden');
+      } catch (err) {
+        feedback.textContent = 'Selecione o texto para copiar.';
+        feedback.classList.remove('hidden');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Enviar resumo formatado direto para o WhatsApp
+    function sendSummaryToWhatsApp(preElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const encoded = encodeURIComponent(`Olá, Loja Mima By RD Modas! Segue minha reserva:\n\n${text}`);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Revelação suave ao rolar
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        reveals.forEach(el => el.classList.add('active'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -25px 0px' });
+
+      reveals.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
